@@ -1,5 +1,5 @@
 // api.js - Local Server Configuration (With Sync)
-const API_BASE_URL = 'http://127.0.0.1:8005';
+const API_BASE_URL = 'https://pos-upgrade-b.vercel.app';
 
 
 // Utility function to safely convert values to numbers

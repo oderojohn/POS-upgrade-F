@@ -1,4 +1,4 @@
-// ProductGrid.js
+ // ProductGrid.js
 import React, { useState, useRef, useEffect } from 'react';
 import "../data/ProductGrid.css";
 
@@ -7,7 +7,7 @@ const ProductGrid = ({ products = [], categories = [], onAddToCart, loading = fa
   const [searchTerm, setSearchTerm] = useState('');
   const [isSearchVisible, setIsSearchVisible] = useState(false);
   const [isLoadingProducts, setIsLoadingProducts] = useState(false);
-  const [layout, setLayout] = useState('grid'); // 'grid', 'compact', 'list', 'minimal'
+  const [layout, setLayout] = useState('minimal'); // 'grid', 'compact', 'list', 'minimal'
   const searchInputRef = useRef(null);
 
   // Predefined color palette for automatic assignment
@@ -18,6 +18,20 @@ const ProductGrid = ({ products = [], categories = [], onAddToCart, loading = fa
     { primary: '#f39c12', background: '#fef5e7', hover: '#d35400' },
     { primary: '#9b59b6', background: '#f4ecf7', hover: '#8e44ad' },
     { primary: '#1abc9c', background: '#e8f8f5', hover: '#16a085' },
+    { primary: '#e67e22', background: '#fdeaa7', hover: '#d35400' },
+    { primary: '#34495e', background: '#ecf0f1', hover: '#2c3e50' },
+    { primary: '#16a085', background: '#d5f4e6', hover: '#1abc9c' },
+    { primary: '#27ae60', background: '#d5f4e6', hover: '#229954' },
+    { primary: '#2980b9', background: '#d4e6f1', hover: '#21618c' },
+    { primary: '#8e44ad', background: '#e8daef', hover: '#7d3c98' },
+    { primary: '#d35400', background: '#fdeaa7', hover: '#ba4a00' },
+    { primary: '#c0392b', background: '#fadbd8', hover: '#a93226' },
+    { primary: '#7d3c98', background: '#e8daef', hover: '#6c3483' },
+    { primary: '#17a589', background: '#d1f2eb', hover: '#138f76' },
+    { primary: '#229954', background: '#d4efdf', hover: '#1e8449' },
+    { primary: '#21618c', background: '#d4e6f1', hover: '#1b4f72' },
+    { primary: '#a93226', background: '#fadbd8', hover: '#922b21' },
+    { primary: '#6c3483', background: '#e8daef', hover: '#5b2c6f' },
   ];
 
   // Layout configurations
